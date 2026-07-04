@@ -1,0 +1,214 @@
+/* Basic reset and global rules */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    overflow-x: hidden;
+}
+
+/* Layout container configuration */
+.container {
+    width: 85%;
+    max-width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-row {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    width: 100%;
+}
+
+.row-reverse {
+    flex-direction: row-reverse;
+}
+
+.content-box {
+    flex: 1;
+}
+
+.image-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.responsive-img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Typography and common text styles */
+.section-heading {
+    font-size: 24pt;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #111111;
+}
+
+.section-text {
+    font-size: 11pt;
+    color: #666666;
+    line-height: 1.6;
+    max-width: 420px;
+}
+
+/* 1. Hero Section (Pure White Background) */
+.hero-section {
+    padding: 100px 0 160px 0;
+    background: #ffffff;
+}
+
+.main-logo {
+    width: 180px;
+    margin-bottom: 30px;
+}
+
+.hero-title {
+    font-size: 20pt;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.hero-subtitle {
+    font-size: 11pt;
+    color: #555555;
+    margin-bottom: 40px;
+}
+
+.apps-download-row {
+    display: flex;
+    gap: 15px;
+}
+
+.apps-download-row img {
+    height: 45px;
+}
+
+/* --- WAVY BACKGROUND SECTIONS (As per image 165742.jpg) --- */
+.wavy-section {
+    position: relative;
+    padding: 140px 0;
+    background-color: #ffffff;
+    overflow: hidden;
+}
+
+/* 2. Channels Section: Wave dips softly from top-left to right */
+.channels-bg {
+    margin-top: -60px;
+    background: linear-gradient(135deg, #f4f5f7 0%, #ffffff 60%);
+    clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+/* 3. Messages Section: Wave gently rises from bottom-right */
+.messages-bg {
+    margin-top: -100px;
+    background: linear-gradient(225deg, #edeef2 0%, #ffffff 50%);
+    clip-path: ellipse(160% 100% at 50% 100%);
+}
+
+/* 4. In Future Section: Blends smoothly towards the white footer */
+.future-bg {
+    margin-top: -80px;
+    background: linear-gradient(180deg, #ffffff 40%, #f4f5f7 100%);
+    clip-path: ellipse(140% 90% at 50% 100%);
+}
+
+/* Container for the single icons image strip */
+.small-icons-container {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+/* Wide strip icons styling aligned with paragraph text width */
+.future-icons-strip {
+    height: auto;
+    width: 100%;
+    max-width: 420px;
+    opacity: 0.8;
+    display: block;
+}
+
+/* 5. Footer Area (Pure White Background) */
+.footer-area {
+    padding: 60px 0 40px 0;
+    background-color: #ffffff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    z-index: 10;
+}
+
+.justify-center {
+    display: flex;
+    justify-content: center;
+}
+
+.footer-download-text {
+    font-size: 10.5pt;
+    color: #333333;
+}
+
+.contact-link-text {
+    font-size: 10pt;
+    color: #444444;
+}
+
+.contact-link {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.brand-footer-logo {
+    margin-top: 20px;
+}
+
+.brand-footer-logo img {
+    height: 35px;
+}
+
+/* Responsive adjustments for mobile viewports */
+@media (max-width: 768px) {
+    .container, .flex-row, .flex-row.row-reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .flex-row {
+        gap: 40px;
+    }
+
+    .section-text {
+        margin: 0 auto;
+    }
+
+    .image-box {
+        margin-top: 30px;
+    }
+
+    .apps-download-row {
+        justify-content: center;
+    }
+
+    .small-icons-container {
+        justify-content: center;
+    }
+}
